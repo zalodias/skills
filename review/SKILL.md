@@ -1,6 +1,6 @@
 ---
 name: review
-description: Review the diff since a pinned point on two axes — Form and Fit — then fix Must and cheap Should findings. Use after /implement, or when the user says "review" or "verify against the spec".
+description: Review the diff since a pinned point on two axes — Form and Fit — then fix Must and cheap Should findings. Use after the implement skill, or when the user says "review" or "verify against the spec".
 disable-model-invocation: true
 ---
 
@@ -8,16 +8,16 @@ disable-model-invocation: true
 
 Perform a code review of the agent implementation, on two axes. Keep the axes separate so a clean style pass cannot hide a wrong implementation, or the reverse.
 
-- **Form** — `/code` + any repo-specific code style rules.
-- **Fit** — the issue `/implement` just used (parent spec + child slice).
+- **Form** — the `code` skill + any repo-specific code style rules.
+- **Fit** — the issue the `implement` skill just used (parent spec + child slice).
 
 ## Steps
 
-1. **Pin** — Use the point from `/implement`. If none, ask. `git rev-parse` it.
+1. **Pin** — Use the point from the `implement` skill. If none, ask. `git rev-parse` it.
 2. **Issue** — The issue from this chat, else `#n` in `git log <fixed-point>..HEAD --oneline`, else ask. Fetch with `gh issue view`. No issue → Fit says "no spec" and skips.
 3. **Spawn two sub-agents in parallel.** Each gets the three-dot diff command, the commit list, and one brief. ~300 words each. Skip what linters and types already enforce.
 
-**Form:** Violations of `/code` or repo docs — cite the rule. Also judgement-call smells in the diff only: mysterious names, duplication, speculative generality, shotgun edits. Tag Must / Should / Consider.
+**Form:** Violations of the `code` skill or repo docs — cite the rule. Also judgement-call smells in the diff only: mysterious names, duplication, speculative generality, shotgun edits. Tag Must / Should / Consider.
 
 **Fit:** (a) missing or partial requirements, (b) behavior the spec did not ask for, (c) implemented but wrong. Quote the spec or acceptance line. Tag Must / Should / Consider.
 

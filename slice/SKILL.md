@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Slice
 
-Decompose a parent feature spec (from `/spec`) into vertical tracer-bullet sub-issues. Parent issue is the source of truth.
+Decompose a parent feature spec (from the `spec` skill) into vertical tracer-bullet sub-issues. Parent issue is the source of truth.
 
 ## Rules
 
@@ -55,4 +55,4 @@ Imperative, product-facing — e.g. `Show primary account balance on home`. No `
 - Never create child issues without explicit approval.
 - Never stuff parent or dependency relationships into issue bodies; platform only, or fail loudly.
 - No file paths or code snippets.
-- Do not auto-invoke from `/spec`; only run when explicitly asked.
+- Do not auto-invoke from the `spec` skill; only run when explicitly asked.

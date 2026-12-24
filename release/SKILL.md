@@ -17,4 +17,4 @@ Bump version, tag, and push a release.
 ## Rules
 
 - Never amend, force-push, or skip hooks.
-- When creating a `release/` branch first, follow `/commit` skill guidelines for branch names and commit messages.
+- When creating a `release/` branch first, follow `commit` skill guidelines for branch names and commit messages.

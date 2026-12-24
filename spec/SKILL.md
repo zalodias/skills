@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Spec
 
-Turn the current conversation into a complete product feature spec and publish it as a parent GitHub issue. No interview — synthesize what was already discussed (after `/grill`).
+Turn the current conversation into a complete product feature spec and publish it as a parent GitHub issue. No interview — synthesize what was already discussed (after the `grill` skill).
 
 ## Steps
 
