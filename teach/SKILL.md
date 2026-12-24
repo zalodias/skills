@@ -24,7 +24,7 @@ Cover any substantive work the agent did in this conversation:
 Determine what to explain:
 
 1. **Explicit target** — if the user points at a file, diff, command, or step, teach that.
-2. **Single substantive action** — if only one non-trivial change or command happened since the last `/teach` (or since the session started), teach it.
+2. **Single substantive action** — if only one non-trivial change or command happened since the last `teach` run (or since the session started), teach it.
 3. **Multiple candidates** — if several distinct substantive changes or commands happened, list them briefly and ask which one(s) to cover. Do not guess.
 
 ### Filtering trivial actions

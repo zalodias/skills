@@ -39,7 +39,7 @@ For a full reshape (wrong commit boundaries), `git reset --soft <base>` then rec
 
 ## Rules
 
-- Follow `/commit` for message format when writing or rewording.
+- Follow the `commit` skill for message format when writing or rewording.
 - Use `--force-with-lease`, never bare `--force`.
 - Force-push only on the feature branch backing the PR — never on `main`, `master`, or shared branches.
 - Never skip hooks (`--no-verify`).
